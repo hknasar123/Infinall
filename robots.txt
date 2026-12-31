@@ -1,0 +1,62 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /api/
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /api/
+
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /api/
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /api/
+
+User-Agent: Claude-User
+Allow: /
+Disallow: /api/
+
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /api/
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /api/
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+
+User-Agent: CCBot
+Allow: /
+Disallow: /api/
+
+User-Agent: meta-externalagent
+Allow: /
+Disallow: /api/
+
+User-Agent: Bytespider
+Allow: /
+Disallow: /api/
+
+User-Agent: cohere-ai
+Allow: /
+Disallow: /api/
+
+Host: https://infinall.ai
+Sitemap: https://infinall.ai/sitemap.xml
